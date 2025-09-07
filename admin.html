@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - ARD store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container" id="login-container">
+    <h2>Login Admin</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="login-error"></p>
+  </div>
+
+  <div class="admin-panel hidden" id="admin-panel">
+    <h2>Panel Admin</h2>
+    <div class="filter-admin">
+      <select id="game-select">
+        <option value="ff">Free Fire</option>
+        <option value="ml">Mobile Legend</option>
+      </select>
+    </div>
+    <div class="form">
+      <input type="text" id="akun-nama" placeholder="Nama akun">
+      <input type="text" id="akun-harga" placeholder="Harga akun">
+      <textarea id="akun-deskripsi" placeholder="Deskripsi akun"></textarea>
+      <input type="file" id="akun-foto" multiple>
+      <button onclick="tambahAkun()">Tambah Akun</button>
+    </div>
+
+    <h3>Daftar Akun</h3>
+    <div id="admin-akun-container"></div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

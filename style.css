@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0f8ff;
+}
+
+header {
+  background: #1e3a8a;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header nav button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+header nav button:hover {
+  background: #1e40af;
+}
+
+#akun-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.akun-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+}
+
+.akun-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.empty-stock {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* login */
+.login-container {
+  max-width: 300px;
+  margin: 100px auto;
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+}
+
+.login-container input {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.admin-panel {
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
